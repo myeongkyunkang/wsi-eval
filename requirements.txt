@@ -1,0 +1,38 @@
+torch==2.8.0
+torchvision
+transformers==4.57.6
+accelerate
+
+openslide-python
+openslide-bin
+opencv-python
+Pillow
+tifffile
+h5py
+
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+PyYAML
+tqdm
+openpyxl
+
+# SlideBench
+deepspeed>=0.12.3  # Minimum 0.12.3, see https://github.com/microsoft/DeepSpeed/pull/4587
+peft>=0.4.0  # Minimum 0.4.0 to support QLoRA
+mmengine>=0.10.3  # Minimum 0.10.3 to support distributed evaluation for MMBench
+fairscale
+einops
+huggingface_hub
+SentencePiece
+timm
+git+https://github.com/mahmoodlab/CONCH.git
+
+# WSI-LLaVA
+monai
+
+# TRIDENT
+trident[slide-encoders] @ git+https://github.com/mahmoodlab/TRIDENT.git@v0.3.2
