@@ -1,10 +1,15 @@
 # WSI-Eval
 
-This is the official repository for "**Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision–language models**".
+This is the official repository for "**Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models**".
 
 ## 📖 Overview
 
-We re-evaluate three WSI-based vision–language models (VLMs) on BCNB and CPTAC data from SlideBench-VQA. We compare accuracy with the majority-class baseline and balanced accuracy with the random-guess baseline.
+Multiple-choice visual question answering benchmarks, such as SlideBench-VQA, have become the standard for evaluating pathology vision-language models (VLMs) on whole-slide images (WSIs), with at least 18 studies reporting accuracy on these tasks between 2025 and 2026. However, many tasks in these benchmarks are severely class-imbalanced. Therefore, comparing models by raw accuracy alone cannot reliably separate true diagnostic capability from majority-class bias. We re-evaluate three WSI-based VLMs on breast, lung, and endometrial cancer tasks, benchmarking accuracy and balanced accuracy against the majority-class and random-guess baselines, respectively. The results reveal that high accuracy often reflects majority-class predictions, model rankings can reverse between metrics, and balanced accuracy gains over random guessing remain marginal in most tasks. Strikingly, on the three-class breast tumor type task, one VLM predicted the majority class for every slide, achieving 90.5% accuracy despite a balanced accuracy of 33.3%, equal to random guessing. Because relying on misleading benchmarks risks mistaking statistical shortcuts for clinical readiness, moving beyond an illusion of progress requires adopting imbalance-aware metrics (such as balanced accuracy) to ensure pathology VLMs reflect genuine diagnostic utility.
+
+<div align="center">
+  <img src="assets/overview.jpg" alt="overview" width="800">
+  <p><em>Class imbalance and model performance on SlideBench-VQA. <b>a</b>, Class distributions for five tasks evaluated on slides from the Early Breast Cancer Core-Needle Biopsy WSI (BCNB) dataset and the Clinical Proteomic Tumor Analysis Consortium (CPTAC). Parentheses show the number of classes, and values to the right of the bars show majority-class percentages. <b>b</b>,<b>c</b>, For each task, accuracy and balanced accuracy of the three WSI-based VLMs are shown alongside the majority-class and random-guess baselines, respectively. Non-VLM markers show results for an attention-based multiple-instance learning model (ABMIL) evaluated only on the breast tumor type task.</em></p>
+</div>
 
 ## 🚀 VLM Re-evaluation
 
