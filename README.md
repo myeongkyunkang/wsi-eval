@@ -1,5 +1,8 @@
 # WSI-Eval
 
+[![Project Page](https://img.shields.io/badge/🌐-Project%20Page-blue)](https://myeongkyunkang.github.io/wsi-eval-page/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.08448-b31b1b.svg)](https://arxiv.org/abs/2612.08448)
+
 This is the official repository for "**Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models**".
 
 ## 📖 Overview
@@ -78,3 +81,16 @@ Thanks to the works below for their implementations, which were useful for this 
 [WSI-VQA](https://github.com/cpystan/WSI-VQA), [WSI-LLaVA](https://github.com/XinhengLyu/WSI-LLaVA), [SlideChat](https://github.com/uni-medical/SlideChat), [CLAM](https://github.com/mahmoodlab/CLAM), [Prov-GigaPath](https://github.com/prov-gigapath/prov-gigapath), and [TRIDENT](https://github.com/mahmoodlab/TRIDENT).
 
 Code from each repository remains subject to its original license.
+
+## 📝 Citation
+
+If you find this work useful in your research, please cite
+
+```
+@article{kang2026accuracy,
+  title={Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models},
+  author={Kang, Myeongkyun and Zhao, Beidi and Huang, Gexin and Ma, Jun and Bashashati, Ali and Gao, Zu-hua and Li, Xiaoxiao},
+  journal={arXiv preprint arXiv:2612.08448},
+  year={2026}
+}
+```
